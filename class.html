@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="para"></p>
+    <script>
+        class ClassName {
+            constructor(name) {
+                this.name = name;
+            }
+            printing() {
+                return "Hi, I am " + this.name;
+            }
+        }
+
+        class Class2 extends ClassName {
+            constructor(name, age) {
+                super(name); 
+                this.age = age;
+            }
+            show() {
+               
+                return this.printing() + "<br>My age is " + this.age;
+            }
+        }
+
+        let e = new Class2("Paramesh", 25);
+        document.getElementById("para").innerHTML = e.show();
+    </script>
+</body>
+</html>
